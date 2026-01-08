@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>tem safadeza aqui</title>
+
+  <style>
+    body {
+      background: black;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #botao {
+      font-size: 30px;
+      padding: 20px 40px;
+      animation: brilho 0.6s infinite alternate;
+    }
+
+    @keyframes brilho {
+      from {
+        box-shadow: 0 0 0px white;
+      }
+      to {
+        box-shadow: 0 0 40px white;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <button id="botao">
+    mães próximas a 30km em Quixadá clique aqui
+  </button>
+
+  <script>
+    const botao = document.getElementById("botao");
+
+    botao.onclick = function () {
+      alert("vá estudar programação em vez de ficar clicando em botão de safadeza 😡🍎");
+    };
+  </script>
+
+</body>
+</html>
